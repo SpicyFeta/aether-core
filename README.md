@@ -1,78 +1,111 @@
 # Aether Core
 
-**Aether Core** is a research-oriented framework for building **self-governing, constitutional multi-agent systems** capable of sustained deliberation, quality-controlled reasoning, and long-term evolutionary improvement.
+**Aether Core** is a research framework for constructing **self-governing, constitutional multi-agent systems** capable of structured deliberation, internal quality control, persistent memory, and long-term evolutionary improvement.
 
-It provides the foundational architecture for collective intelligence systems that operate with internal governance, adversarial critique, memory continuity, and self-ratification mechanisms.
+The project explores the foundations of collective intelligence systems that can maintain coherence, critique their own outputs, enforce internal constraints, and improve over time with reduced external supervision.
 
-## Vision
+## Research Motivation
 
-Contemporary agent frameworks primarily address orchestration, tool use, and short-term task execution. Aether Core addresses a different and more fundamental problem: how to construct agent collectives that can:
+Current dominant agent frameworks focus primarily on orchestration, tool integration, and short-horizon task execution. While valuable, these systems generally lack robust mechanisms for:
 
-- Maintain coherent long-term identity and memory
-- Conduct structured, multi-perspective deliberation
-- Enforce internal quality and constitutional constraints
-- Evolve their own capabilities over time through self-review and improvement
-- Operate with reduced reliance on constant external human oversight
+- Sustained internal deliberation and adversarial critique
+- Explicit constitutional or normative governance
+- Long-term memory continuity and controlled forgetting
+- Systematic self-evaluation and improvement
+- Reduced dependence on continuous human oversight in complex domains
 
-The project is motivated by the recognition that scaling individual agent intelligence is insufficient for complex, high-stakes domains. Robust collective cognition requires explicit mechanisms for governance, critique, memory, and self-correction.
+Aether Core treats these capabilities as first-class architectural concerns rather than optional enhancements.
 
-## Core Architectural Principles
+## Core Vision
 
-Aether Core is built around several interlocking components:
+Aether Core aims to provide the substrate for agent collectives that exhibit properties closer to institutional or organizational reasoning than to individual tool-using agents. This includes:
 
-- **Constitutional Foundation** — A non-negotiable core of principles that govern agent behavior and system evolution.
-- **Deliberation Protocol** — A structured, multi-phase process enabling adversarial review, synthesis, and ratification of outputs.
-- **Memory Fabric** — A persistent, provenance-aware memory system supporting high-contention read/write operations and long-term continuity.
-- **Quality Oracle** — An internal evaluation mechanism that scores outputs against constitutional and quality standards.
-- **Evolution Engine** — Mechanisms for studying past performance and improving future behavior across sessions and generations of agents.
-- **Radical Modularity** — Every major component is designed to be replaceable and independently evolvable.
+- Multi-perspective deliberation with explicit phases of proposal, critique, synthesis, and ratification
+- Internal mechanisms for detecting and mitigating low-quality or misaligned outputs
+- Persistent, queryable memory systems with provenance and contention handling
+- Evolutionary processes that allow the system to improve its own performance across sessions
+- Clear separation between substrate limitations and aspirational capabilities
 
-These components are intended to work together as a coherent substrate rather than as isolated features.
+The long-term direction includes support for more advanced interfaces (including spatial and interactive representations) once the foundational governance and reasoning layers are sufficiently stable.
 
-## Comparison with Existing Frameworks
+## Architectural Components
 
-| Dimension                        | LangGraph / CrewAI / AutoGen      | Aether Core                                      |
-|----------------------------------|-----------------------------------|--------------------------------------------------|
-| **Primary Focus**                | Orchestration and task execution  | Self-governance and collective cognition         |
-| **Deliberation & Critique**      | Limited or absent                 | Structured multi-phase deliberation protocol     |
-| **Constitutional Constraints**   | Minimal                           | Explicit and non-negotiable                      |
-| **Memory Architecture**          | Session-scoped or basic           | Persistent, provenance-rich Memory Fabric        |
-| **Quality Control**              | External or heuristic             | Internal Quality Oracle with self-ratification   |
-| **Long-term Evolution**          | Not native                        | Explicit evolution mechanisms across runs        |
-| **Explainability & Auditability**| Variable                          | Strong by architectural design                   |
-| **Target Domains**               | General automation                | High-stakes, defense, scientific, and governance |
+### 1. Constitutional Layer
+A non-amendable (in spirit) core of principles that defines acceptable system behavior and guides evolution. Amendments require demonstrated superiority and full deliberation.
 
-Aether Core does not aim to replace existing orchestration frameworks. It is designed to serve as a governance and reasoning layer that can potentially integrate with or sit above such systems.
+### 2. Deliberation Protocol
+A structured, multi-phase process supporting proposal, adversarial critique, synthesis, and ratification. The protocol is designed to be substrate-aware and explicitly logs limitations.
 
-## Current Status
+### 3. Memory Fabric
+A persistent memory system supporting node creation, versioning, provenance tracking, integrity verification, and high-contention operations. Memory nodes carry rich metadata including charter references and limitation declarations.
 
-Aether Core is in active foundational development. The project has established:
+### 4. Quality Oracle
+An internal evaluation system that scores outputs according to constitutional standards, elegance, clarity, power, and absence of mediocrity. It can emit veto signals or raise contention.
 
-- A constitutional and ontological core
-- A deliberation protocol with self-ratification
-- Memory Fabric and Quality Oracle components
-- Multiple iterations of self-governing session execution
+### 5. Evolution Mechanisms
+Processes for distilling insights from past sessions, identifying recurring limitations, and proposing improvements to future behavior or architecture.
 
-Significant work remains in areas such as native runtime support, advanced distillation, hybrid execution modes, and higher-fidelity interfaces.
+### 6. Radical Modularity
+Every major component is designed to be independently replaceable. This enables both research flexibility and long-term maintainability.
 
-## Research Directions
+## Comparison with Existing Approaches
 
-The project is particularly interested in:
+| Dimension                        | Typical Agent Frameworks (LangGraph, CrewAI, AutoGen, etc.) | Aether Core                                              |
+|----------------------------------|-------------------------------------------------------------|----------------------------------------------------------|
+| **Primary Orientation**          | Task orchestration and execution                            | Collective governance and long-term reasoning            |
+| **Deliberation & Critique**      | Minimal or implicit                                         | Explicit multi-phase deliberation protocol               |
+| **Governance**                   | Weak or absent                                              | Constitutional foundation + self-ratification            |
+| **Memory**                       | Usually session-scoped or basic persistence                 | Rich, provenance-aware Memory Fabric                     |
+| **Quality Control**              | External evaluation or simple heuristics                    | Internal Quality Oracle with veto capability             |
+| **Self-Improvement**             | Limited or absent                                           | Explicit evolution mechanisms across sessions            |
+| **Explainability**               | Variable                                                    | Strong by design (provenance, deliberation traces)       |
+| **Target Use Cases**             | General automation and productivity                         | High-stakes domains requiring trust, auditability, and resilience |
 
-- Mechanisms for scalable collective deliberation
-- Long-term memory continuity and forgetting policies
-- Self-evaluation and constitutional enforcement at scale
-- Integration of governance layers with existing agent ecosystems
+Aether Core is not intended as a direct replacement for existing orchestration frameworks. It is designed to function as a governance and reasoning layer that can complement or integrate with such systems.
+
+## Current Development Status
+
+Aether Core has completed multiple foundational increments establishing:
+
+- Constitutional and ontological foundations
+- A working deliberation protocol with self-ratification
+- Memory Fabric implementation
+- Quality Oracle and basic evolution mechanisms
+- Extensive self-application of the governance processes (self-ratification meta-sessions)
+
+The system remains substrate-constrained (primarily simulation-first execution) and continues to log limitations transparently.
+
+## Research Priorities
+
+- Scalable deliberation under context and token constraints
+- Advanced distillation and memory compression techniques
+- Stronger integration between Quality Oracle outputs and system evolution
+- Hybrid execution models bridging simulation and native runtimes
 - Foundations for future interactive and spatial interfaces
+
+## Repository Structure
+
+```
+aether-core/
+├── README.md
+├── core/                 # Constitutional, ontological, and strategic layers
+├── memory/               # Memory Fabric implementation
+├── protocols/            # Deliberation protocol and related mechanisms
+├── agents/               # Role definitions and agent charters
+├── quality/              # Quality Oracle implementation
+├── evolution/            # Evolution and distillation mechanisms
+├── docs/                 # Research notes and architectural documentation
+└── demos/                # Demonstration interfaces and examples
+```
 
 ## Getting Started
 
-The current codebase reflects an incremental, research-driven development process. Detailed setup instructions and examples will be provided as the core stabilizes.
+Detailed setup and usage instructions will be added as the core components stabilize. The project currently reflects an incremental, research-driven development process with heavy emphasis on explicit limitation tracking and self-application of governance mechanisms.
 
 ## License
 
-To be determined. Likely permissive with strong attribution and research-use considerations.
+To be determined. Research and attribution-focused licensing is under consideration.
 
 ---
 
-**Aether Core** — Toward systems that can reason, govern, and improve themselves.
+**Aether Core** — Foundations for self-governing collective intelligence.
