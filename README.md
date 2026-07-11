@@ -28,9 +28,9 @@ Aether Core provides the architectural substrate for agent collectives that can:
 
 ## System Architecture
 
-![Aether Core Architecture](docs/images/architecture.png)
+![Aether Core High-Level Architecture](docs/GqKiN.jpg)
 
-The system is organized around several tightly integrated layers:
+The system is organized around several tightly integrated components:
 
 ### Constitutional Layer
 Defines the non-negotiable principles that govern acceptable behavior and guide system evolution.
@@ -38,7 +38,7 @@ Defines the non-negotiable principles that govern acceptable behavior and guide 
 ### Deliberation Protocol
 A structured seven-phase process enabling proposal, adversarial critique, synthesis, quality review, ratification, and distillation.
 
-![Deliberation Protocol Flow](docs/images/deliberation-protocol.png)
+![Deliberation Protocol Flow](docs/9wsz3.jpg)
 
 ### Memory Fabric
 A persistent memory system with provenance tracking, versioning, integrity verification, and support for high-contention operations.
